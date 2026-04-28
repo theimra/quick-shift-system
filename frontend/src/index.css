@@ -1,0 +1,92 @@
+/* src/index.css                                              */
+/* ─── Quick Shift – Minimal Global Reset ─────────────────── */
+/* NOTE: Most styling is handled by Emotion CSS inside each   */
+/* component. This file only contains browser resets that     */
+/* must be applied before React mounts.                       */
+
+/* ── Box model reset ───────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Base body ─────────────────────────────────────────────── */
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f0f3ff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Root container ────────────────────────────────────────── */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ── Typography reset ──────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: inherit;
+  font-size: inherit;
+}
+
+/* ── Link reset ────────────────────────────────────────────── */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ── Form element reset ────────────────────────────────────── */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ── Remove number input spinners ──────────────────────────── */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ── Remove autofill yellow background (Chrome/Safari) ─────── */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #f0f3ff inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ── Image reset ───────────────────────────────────────────── */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ── Remove list styles ────────────────────────────────────── */
+ul, ol {
+  list-style: none;
+}

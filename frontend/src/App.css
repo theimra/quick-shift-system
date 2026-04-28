@@ -1,0 +1,10 @@
+/* src/App.css                                                */
+/* ─── Quick Shift ────────────────────────────────────────── */
+/* This file is intentionally left empty.                     */
+/*                                                            */
+/* All component styling is handled by Emotion CSS directly   */
+/* inside each .jsx file using the css`` template literal.    */
+/*                                                            */
+/* Global resets are in:  src/index.css                       */
+/* Global styles are in:  src/main.jsx  (via <Global />)      */
+/* Shared colours are in: src/constants/colors.js             */

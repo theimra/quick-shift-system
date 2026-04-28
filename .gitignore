@@ -1,0 +1,16 @@
+# Frontend
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+
+# Backend
+.env
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
